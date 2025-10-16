@@ -48,9 +48,9 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="flex flex-col">
+<div class="flex flex-col h-screen">
 	<NavigationMenu.Root
-		class="w-full max-w-none items-center justify-between border-b bg-background px-4 py-3"
+		class="w-full max-w-none items-center justify-between border-b bg-background px-4 py-3 flex-none"
 	>
 		<NavigationMenu.List>
 			<NavigationMenu.Item>
@@ -76,5 +76,7 @@
 		</Button>
 	</NavigationMenu.Root>
 
-	{@render children?.()}
+	<div class="flex-1 h-full overflow-y-hidden">
+		{@render children?.()}
+	</div>
 </div>
