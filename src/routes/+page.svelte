@@ -24,7 +24,7 @@
 
 			status = 'Selecting bundle...';
 			const bundle = await duckdb.selectBundle(MANUAL_BUNDLES);
-			const worker = new Worker(bundle.mainWorker!, { type: bundle.workerType ?? 'module' });
+			const worker = new Worker(bundle.mainWorker!, { type: 'module' });
 			const logger = new duckdb.ConsoleLogger();
 			const db = new duckdb.AsyncDuckDB(logger, worker);
 
@@ -34,7 +34,7 @@
 			status = 'Running sample query...';
 			const connection = await db.connect();
 			try {
-				const result = await connection.query<{ value: number }>(
+				const result = await connection.query(
 					'SELECT range as value FROM generate_series(0, 4) AS t(range)'
 				);
 

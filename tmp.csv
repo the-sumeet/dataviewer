@@ -1,0 +1,6 @@
+ProductID,ProductName,Category,Price,StockQuantity
+101,Laptop,Electronics,1200.00,50
+102,Smartphone,Electronics,700.00,150
+103,Desk Chair,Furniture,250.00,30
+104,Coffee Maker,Appliances,80.00,100
+105,Headphones,Electronics,150.00,200
